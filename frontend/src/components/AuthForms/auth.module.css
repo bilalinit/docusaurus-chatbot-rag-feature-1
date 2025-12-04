@@ -1,0 +1,71 @@
+/* frontend/src/components/AuthForms/auth.module.css */
+
+/* This file can be used for more specific or global auth-related styles
+   if AuthForms.module.css becomes too component-specific.
+   For now, it's mostly a placeholder if separate modular styles are desired
+   for a broader 'auth' context.
+*/
+
+.authContainer {
+    /* Styles for the overall authentication area, could be glassmorphism */
+    /* Example glassmorphism effect */
+    background: rgba(255, 255, 255, 0.1); /* White with some transparency */
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    color: var(--ifm-font-color-base); /* Ensure text is readable */
+}
+
+/* Dark mode adjustments */
+[data-theme='dark'] .authContainer {
+    background: rgba(0, 0, 0, 0.2); /* Darker transparent background */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.authForm {
+    /* Specific form background for glassmorphism if needed */
+    background: rgba(255, 255, 255, 0.05); /* Slightly lighter transparent */
+}
+
+[data-theme='dark'] .authForm {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.formGroup input,
+.formGroup textarea,
+.formGroup select {
+    /* Ensure inputs fit glassmorphism if container is transparent */
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
+    color: var(--ifm-font-color-base);
+}
+
+[data-theme='dark'] .formGroup input,
+[data-theme='dark'] .formGroup textarea,
+[data-theme='dark'] .formGroup select {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+    color: var(--ifm-color-secondary-darker);
+}
+
+[data-theme='dark'] .formGroup input::placeholder,
+[data-theme='dark'] .formGroup textarea::placeholder {
+    color: var(--ifm-color-secondary-light);
+}
+
+.submitButton {
+    /* Button specific styles for glassmorphism */
+    background: linear-gradient(135deg, var(--ifm-color-primary), var(--ifm-color-primary-dark));
+    border: none;
+    color: white;
+}
+
+.submitButton:hover {
+    background: linear-gradient(135deg, var(--ifm-color-primary-dark), var(--ifm-color-primary));
+}
